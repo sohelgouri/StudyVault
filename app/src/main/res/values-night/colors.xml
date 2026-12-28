@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Basic Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Brand Colors -->
+    <color name="primary">#B69AFB</color>
+    <color name="on_primary">#24163F</color>
+    <color name="primary_container">#493477</color>
+    <color name="on_primary_container">#EAE3FF</color>
+
+    <!-- Background -->
+    <color name="background">#15121D</color>
+    <color name="surface">#211C2B</color>
+    <color name="surface_variant">#302940</color>
+
+    <!-- Text -->
+    <color name="text_primary">#F3EEFF</color>
+    <color name="text_secondary">#B9AECF</color>
+    <color name="text_hint">#8D829F</color>
+
+    <!-- UI Colors -->
+    <color name="border">#403750</color>
+    <color name="success">#72D6A8</color>
+    <color name="warning">#F2BD69</color>
+    <color name="error">#FF8297</color>
+
+</resources>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F7F5FF"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- FILE TITLE -->
+        <TextView
+            android:id="@+id/tvFileTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="File Name"
+            android:textColor="#29213D"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:maxLines="3"
+            android:ellipsize="end" />
+
+        <!-- IMAGE PREVIEW -->
+        <ImageView
+            android:id="@+id/imagePreview"
+            android:layout_width="match_parent"
+            android:layout_height="350dp"
+            android:layout_marginTop="20dp"
+            android:adjustViewBounds="true"
+            android:background="#EAE3FF"
+            android:padding="8dp"
+            android:scaleType="fitCenter"
+            android:contentDescription="Image preview"
+            android:visibility="gone" />
+
+        <!-- TEXT PREVIEW -->
+        <TextView
+            android:id="@+id/textPreview"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:background="#FFFFFF"
+            android:padding="16dp"
+            android:text="File preview will appear here."
+            android:textColor="#29213D"
+            android:textSize="15sp"
+            android:lineSpacingExtra="5dp"
+            android:visibility="visible" />
+
+        <!-- OPEN EXTERNAL BUTTON -->
+        <Button
+            android:id="@+id/btnOpenExternal"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="24dp"
+            android:backgroundTint="#7952D6"
+            android:text="Open File"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+</ScrollView>

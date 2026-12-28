@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F7F5FF"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- HEADER -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="My Assignments"
+            android:textColor="#29213D"
+            android:textSize="27sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:text="Organize your tasks and deadlines"
+            android:textColor="#77718A"
+            android:textSize="14sp" />
+
+        <!-- ASSIGNMENT COUNT -->
+        <TextView
+            android:id="@+id/tvAssignmentCount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:background="#EAE3FF"
+            android:padding="16dp"
+            android:text="Total Assignments: 0"
+            android:textColor="#5936A5"
+            android:textSize="19sp"
+            android:textStyle="bold" />
+
+        <!-- FORM HEADING -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Add New Assignment"
+            android:textColor="#29213D"
+            android:textSize="19sp"
+            android:textStyle="bold" />
+
+        <!-- ASSIGNMENT TITLE -->
+        <EditText
+            android:id="@+id/etAssignmentTitle"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="14dp"
+            android:backgroundTint="#B7A5E8"
+            android:hint="Enter assignment title"
+            android:inputType="textCapSentences"
+            android:padding="12dp"
+            android:textColor="#29213D"
+            android:textColorHint="#888299" />
+
+        <!-- SUBJECT SPINNER -->
+        <Spinner
+            android:id="@+id/spinnerAssignmentSubject"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#B7A5E8"
+            android:padding="8dp" />
+
+        <!-- DUE DATE BUTTON -->
+        <Button
+            android:id="@+id/btnSelectDueDate"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#EAE3FF"
+            android:text="Select Due Date"
+            android:textAllCaps="false"
+            android:textColor="#5936A5"
+            android:textSize="15sp" />
+
+        <!-- ADD BUTTON -->
+        <Button
+            android:id="@+id/btnAddAssignment"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="#7952D6"
+            android:text="Add Assignment"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <!-- LIST HEADING -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:text="Your Assignments"
+            android:textColor="#29213D"
+            android:textSize="19sp"
+            android:textStyle="bold" />
+
+        <!-- ASSIGNMENT LIST -->
+        <ListView
+            android:id="@+id/listAssignments"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:divider="#E5DFF2"
+            android:dividerHeight="10dp"
+            android:nestedScrollingEnabled="false"
+            android:scrollbars="none" />
+
+    </LinearLayout>
+
+</ScrollView>

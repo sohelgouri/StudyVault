@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="?android:attr/colorBackground">
+
+    <!-- Screen Title -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="My Subjects"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="?android:attr/textColorPrimary"/>
+
+    <!-- Subject Count -->
+    <TextView
+        android:id="@+id/tvSubjectCount"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Total Subjects: 0"
+        android:textSize="14sp"
+        android:textColor="?android:attr/textColorSecondary"
+        android:layout_marginTop="8dp"/>
+
+    <!-- Subject Input -->
+    <EditText
+        android:id="@+id/etSubjectName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter subject name"
+        android:inputType="textCapWords"
+        android:singleLine="true"
+        android:layout_marginTop="24dp"/>
+
+    <!-- Add Button -->
+    <Button
+        android:id="@+id/btnAddSubject"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Add Subject"
+        android:textAllCaps="false"
+        android:layout_marginTop="10dp"/>
+
+    <!-- Subject List -->
+    <ListView
+        android:id="@+id/listSubjects"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:dividerHeight="8dp"
+        android:divider="@android:color/transparent"
+        android:layout_marginTop="20dp"/>
+
+</LinearLayout>
